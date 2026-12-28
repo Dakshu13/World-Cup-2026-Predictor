@@ -1,5 +1,10 @@
 # FIFA World Cup 2026: team strength ranking
 
+## Why I built it
+
+I wanted to apply Python and SQL to a tournament I was curious about.
+
+
 A pipeline that loads team and player data into SQLite, explores it, engineers features and ranks teams by a **hand-weighted strength score**. It was built before the tournament.
 
 This is a ranking, not a trained prediction model. The data holds no match outcomes suitable for learning the weights, so they are chosen by hand. An earlier version trained a Random Forest on a target derived from the same score, which was circular, and it has been removed.
