@@ -1,0 +1,59 @@
+team,confederation,fifa_ranking,qualified,host_nation,previous_wc_appearances,best_wc_result,qualifier_matches_played,qualifier_wins,qualifier_draws,qualifier_losses,qualifier_goals_scored,qualifier_goals_conceded,qualifier_goal_difference,qualifier_points,form_last5
+Brazil,CONMEBOL,4,1,0,22,Winner,18,12,4,2,45,18,27,40,WWDWW
+Argentina,CONMEBOL,1,1,0,18,Winner,18,13,3,2,48,15,33,42,WWWWW
+France,UEFA,2,1,0,16,Winner,10,8,1,1,32,8,24,25,WWWDW
+England,UEFA,5,1,0,17,Winner,10,7,2,1,28,9,19,23,WDWWW
+Spain,UEFA,8,1,0,16,Winner,10,8,1,1,30,7,23,25,WWWWD
+Germany,UEFA,16,1,0,20,Winner,10,6,2,2,25,14,11,20,DWWLW
+Portugal,UEFA,6,1,0,8,3rd Place,10,7,2,1,31,10,21,23,WWWWW
+Netherlands,UEFA,7,1,0,11,Runner Up,10,7,1,2,27,11,16,22,WWDWL
+Belgium,UEFA,3,1,0,14,3rd Place,10,6,3,1,24,10,14,21,WDWWW
+Italy,UEFA,9,1,0,18,Winner,10,6,2,2,22,11,11,20,DWWWD
+Croatia,UEFA,10,1,0,8,3rd Place,10,6,2,2,20,10,10,20,WDWLW
+Denmark,UEFA,21,1,0,6,Runner Up,10,6,3,1,22,9,13,21,WWDWW
+Switzerland,UEFA,19,1,0,12,4th Place,10,5,3,2,18,10,8,18,DWWDW
+Austria,UEFA,25,1,0,8,3rd Place,10,5,2,3,19,13,6,17,WLWWL
+Serbia,UEFA,33,1,0,13,4th Place,10,5,2,3,18,14,4,17,WDWLW
+Poland,UEFA,28,1,0,9,3rd Place,10,4,3,3,16,13,3,15,DLWWD
+Turkey,UEFA,40,1,0,5,3rd Place,10,5,1,4,17,15,2,16,WWLLD
+Ukraine,UEFA,24,1,0,3,Quarter Final,10,4,3,3,15,12,3,15,WDWDL
+Scotland,UEFA,39,1,0,8,Group Stage,10,5,1,4,16,14,2,16,WLWWL
+Slovakia,UEFA,48,1,0,2,Round of 16,10,4,2,4,14,15,-1,14,DWLWL
+USA,CONCACAF,13,1,1,11,Quarter Final,14,9,3,2,34,14,20,30,WWWWW
+Mexico,CONCACAF,15,1,1,17,Quarter Final,14,8,3,3,30,16,14,27,WWDWL
+Canada,CONCACAF,47,1,1,2,Group Stage,14,7,4,3,26,15,11,25,WDWWW
+Panama,CONCACAF,49,1,0,3,Group Stage,14,5,3,6,18,22,-4,18,WLWDL
+Costa Rica,CONCACAF,52,1,0,6,Quarter Final,14,5,2,7,17,23,-6,17,LWWLL
+Jamaica,CONCACAF,61,1,0,1,Group Stage,14,4,3,7,15,24,-9,15,LDDWL
+Honduras,CONCACAF,68,1,0,3,Group Stage,14,3,4,7,13,25,-12,13,LLDWL
+Cuba,CONCACAF,130,1,0,1,Group Stage,14,2,3,9,10,30,-20,9,LLLWL
+Morocco,CAF,14,1,0,6,4th Place,10,7,2,1,22,7,15,23,WWWWW
+Senegal,CAF,20,1,0,4,Quarter Final,10,6,3,1,20,8,12,21,WWDWW
+Nigeria,CAF,31,1,0,7,Round of 16,10,5,3,2,18,10,8,18,WDWWL
+Egypt,CAF,34,1,0,3,Group Stage,10,5,2,3,16,11,5,17,WDWLD
+Cameroon,CAF,43,1,0,8,Quarter Final,10,4,3,3,15,12,3,15,DWWLL
+Ghana,CAF,60,1,0,4,Quarter Final,10,4,2,4,13,14,-1,14,WLLWD
+Tunisia,CAF,29,1,0,6,Round of 16,10,4,2,4,12,13,-1,14,DWLWL
+Algeria,CAF,35,1,0,4,Round of 16,10,3,3,4,11,13,-2,12,LDDWL
+South Africa,CAF,67,1,0,3,Quarter Final,10,3,2,5,10,16,-6,11,LWLWL
+Mali,CAF,57,1,0,1,Group Stage,10,2,3,5,9,17,-8,9,DLLWL
+Congo DR,CAF,55,1,0,1,Group Stage,10,2,2,6,8,18,-10,8,LLDLL
+Ivory Coast,CAF,48,1,0,3,Group Stage,10,3,1,6,10,18,-8,10,LLWLL
+Japan,AFC,23,1,0,7,Round of 16,18,13,3,2,42,12,30,42,WWWWW
+South Korea,AFC,22,1,0,11,4th Place,18,11,4,3,36,16,20,37,WWDWW
+Australia,AFC,23,1,0,6,Round of 16,18,10,4,4,32,18,14,34,WDWWL
+Iran,AFC,21,1,0,6,Group Stage,18,9,5,4,28,18,10,32,WWDLD
+Saudi Arabia,AFC,56,1,0,6,Round of 16,18,7,4,7,22,24,-2,25,WLWDL
+Iraq,AFC,63,1,0,2,Group Stage,18,6,5,7,20,25,-5,23,DWLWL
+Uzbekistan,AFC,74,1,0,0,Debut,18,6,3,9,18,27,-9,21,LLDWL
+Qatar,AFC,37,1,0,2,Group Stage,18,5,4,9,17,28,-11,19,WLLLD
+Jordan,AFC,87,1,0,1,Group Stage,18,4,4,10,14,30,-16,16,LLDLL
+Indonesia,AFC,130,1,0,1,Group Stage,18,3,3,12,12,35,-23,12,LLLLL
+Colombia,CONMEBOL,12,1,0,7,Quarter Final,18,10,4,4,35,18,17,34,WWWDW
+Uruguay,CONMEBOL,17,1,0,14,Winner,18,9,4,5,30,20,10,31,WDWWL
+Ecuador,CONMEBOL,44,1,0,4,Round of 16,18,7,4,7,24,24,0,25,DWWLL
+Paraguay,CONMEBOL,63,1,0,9,Runner Up,18,5,5,8,18,26,-8,20,LDDWL
+Venezuela,CONMEBOL,69,1,0,1,Group Stage,18,4,4,10,15,30,-15,16,LLDWL
+Bolivia,CONMEBOL,85,1,0,6,Group Stage,18,3,3,12,13,38,-25,12,LLLLL
+Chile,CONMEBOL,42,0,0,9,3rd Place,18,4,4,10,16,30,-14,16,DLLLL
+Peru,CONMEBOL,71,0,0,5,Runner Up,18,3,4,11,14,32,-18,13,LLLLD

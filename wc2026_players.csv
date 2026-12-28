@@ -1,0 +1,70 @@
+team,player_name,position,age,club,club_league,club_goals_2024_25,club_assists_2024_25,club_appearances_2024_25,international_caps,international_goals,current_form_rating,injury_risk,is_captain,world_class_rating
+Brazil,Vinicius Jr,Forward,24,Real Madrid,La Liga,28,12,38,45,18,9.2,Low,0,10
+Brazil,Rodrygo,Forward,24,Real Madrid,La Liga,18,10,36,38,12,8.5,Low,0,8
+Brazil,Raphinha,Forward,28,Barcelona,La Liga,22,14,37,52,22,8.8,Low,0,8
+Brazil,Bruno Guimaraes,Midfielder,27,Newcastle,Premier League,8,10,34,42,8,8.7,Low,0,8
+Brazil,Casemiro,Midfielder,33,Man United,Premier League,4,5,28,82,8,7.2,Medium,0,7
+Brazil,Alisson,Goalkeeper,32,Liverpool,Premier League,0,0,32,72,0,8.8,Low,1,9
+Brazil,Marquinhos,Defender,31,PSG,Ligue 1,3,2,30,85,10,8.5,Low,0,8
+Argentina,Lionel Messi,Forward,37,Inter Miami,MLS,18,20,28,188,106,9.0,Medium,1,10
+Argentina,Julian Alvarez,Forward,25,Atletico Madrid,La Liga,24,10,36,38,18,9.1,Low,0,9
+Argentina,Lautaro Martinez,Forward,27,Inter Milan,Serie A,26,8,34,52,28,9.0,Low,0,9
+Argentina,Rodrigo De Paul,Midfielder,31,Atletico Madrid,La Liga,6,8,32,68,14,8.2,Low,0,7
+Argentina,Enzo Fernandez,Midfielder,24,Chelsea,Premier League,8,10,34,38,8,8.5,Low,0,8
+Argentina,Emiliano Martinez,Goalkeeper,32,Aston Villa,Premier League,0,0,34,42,0,9.0,Low,0,9
+Argentina,Cristian Romero,Defender,26,Tottenham,Premier League,3,2,30,32,2,8.8,Low,0,8
+France,Kylian Mbappe,Forward,26,Real Madrid,La Liga,32,12,36,82,48,9.5,Low,1,10
+France,Antoine Griezmann,Forward,33,Atletico Madrid,La Liga,18,14,34,128,44,8.5,Medium,0,9
+France,Ousmane Dembele,Forward,28,PSG,Ligue 1,16,18,34,52,14,8.8,Low,0,8
+France,Aurelien Tchouameni,Midfielder,25,Real Madrid,La Liga,4,6,32,32,4,8.7,Low,0,8
+France,Adrien Rabiot,Midfielder,30,Juventus,Serie A,8,6,30,52,8,8.0,Low,0,7
+France,Mike Maignan,Goalkeeper,29,AC Milan,Serie A,0,0,34,22,0,9.0,Low,0,9
+France,William Saliba,Defender,24,Arsenal,Premier League,4,2,34,22,2,9.0,Low,0,9
+England,Harry Kane,Forward,31,Bayern Munich,Bundesliga,34,14,34,98,68,9.2,Low,1,9
+England,Jude Bellingham,Midfielder,21,Real Madrid,La Liga,18,12,34,42,12,9.3,Low,0,10
+England,Phil Foden,Midfielder,25,Man City,Premier League,18,14,34,48,12,9.0,Low,0,9
+England,Bukayo Saka,Forward,23,Arsenal,Premier League,20,16,34,42,14,9.1,Low,0,9
+England,Marcus Rashford,Forward,27,Man United,Premier League,12,8,30,62,18,7.8,Medium,0,7
+England,Jordan Pickford,Goalkeeper,31,Everton,Premier League,0,0,30,62,0,8.2,Low,0,7
+England,John Stones,Defender,30,Man City,Premier League,2,3,28,62,4,8.5,Medium,0,8
+Spain,Pedri,Midfielder,22,Barcelona,La Liga,10,14,28,38,6,9.0,Medium,0,9
+Spain,Gavi,Midfielder,20,Barcelona,La Liga,8,12,26,38,8,8.8,Medium,0,8
+Spain,Rodri,Midfielder,28,Man City,Premier League,6,8,30,42,6,9.2,Low,1,9
+Spain,Lamine Yamal,Forward,17,Barcelona,La Liga,18,16,34,18,8,9.4,Low,0,10
+Spain,Alvaro Morata,Forward,32,AC Milan,Serie A,14,8,32,72,38,8.0,Low,0,7
+Spain,Unai Simon,Goalkeeper,27,Athletic Bilbao,La Liga,0,0,34,32,0,8.5,Low,0,8
+Spain,Dani Carvajal,Defender,33,Real Madrid,La Liga,2,4,28,82,4,8.2,Medium,0,7
+Germany,Florian Wirtz,Midfielder,21,Bayer Leverkusen,Bundesliga,18,20,32,22,8,9.3,Low,0,10
+Germany,Jamal Musiala,Midfielder,22,Bayern Munich,Bundesliga,16,14,32,28,10,9.1,Low,0,9
+Germany,Kai Havertz,Forward,25,Arsenal,Premier League,14,10,34,52,18,8.5,Low,0,8
+Germany,Leroy Sane,Forward,29,Bayern Munich,Bundesliga,14,12,30,62,18,8.2,Medium,0,7
+Germany,Manuel Neuer,Goalkeeper,39,Bayern Munich,Bundesliga,0,0,28,122,0,8.0,High,1,8
+Germany,Antonio Rudiger,Defender,32,Real Madrid,La Liga,3,2,30,62,4,8.5,Low,0,8
+Portugal,Cristiano Ronaldo,Forward,40,Al Nassr,Saudi Pro,38,10,28,212,128,8.0,Medium,1,9
+Portugal,Bruno Fernandes,Midfielder,30,Man United,Premier League,12,14,34,68,14,8.5,Low,0,8
+Portugal,Bernardo Silva,Midfielder,30,Man City,Premier League,10,14,34,72,14,8.8,Low,0,9
+Portugal,Rafael Leao,Forward,25,AC Milan,Serie A,16,12,32,32,8,8.8,Low,0,8
+Portugal,Ruben Dias,Defender,27,Man City,Premier League,2,2,32,52,2,9.0,Low,0,9
+Portugal,Diogo Costa,Goalkeeper,25,Porto,Primeira Liga,0,0,34,18,0,8.5,Low,0,8
+Morocco,Achraf Hakimi,Defender,26,PSG,Ligue 1,6,14,34,68,6,9.0,Low,1,9
+Morocco,Hakim Ziyech,Midfielder,32,Galatasaray,Super Lig,14,10,30,68,18,8.0,Medium,0,7
+Morocco,Youssef En-Nesyri,Forward,28,Fenerbahce,Super Lig,22,8,32,52,18,8.5,Low,0,8
+Morocco,Sofyan Amrabat,Midfielder,28,Fiorentina,Serie A,4,6,30,42,2,8.2,Low,0,7
+Morocco,Bono,Goalkeeper,33,Al Qadsiah,Saudi Pro,0,0,28,42,0,8.5,Low,0,8
+Japan,Takefusa Kubo,Forward,23,Real Sociedad,La Liga,12,10,32,28,8,8.8,Low,0,8
+Japan,Ritsu Doan,Forward,26,Freiburg,Bundesliga,10,8,30,42,14,8.5,Low,0,7
+Japan,Wataru Endo,Midfielder,31,Liverpool,Premier League,4,6,30,52,8,8.2,Low,1,7
+Japan,Kaoru Mitoma,Forward,27,Brighton,Premier League,14,12,32,32,10,8.8,Low,0,8
+Japan,Shuichi Gonda,Goalkeeper,35,Shimizu,J-League,0,0,28,62,0,7.8,Low,0,6
+USA,Christian Pulisic,Forward,26,AC Milan,Serie A,14,10,32,62,28,8.8,Low,1,8
+USA,Gio Reyna,Midfielder,22,Dortmund,Bundesliga,8,10,28,22,6,8.2,Medium,0,7
+USA,Tyler Adams,Midfielder,26,Bournemouth,Premier League,2,6,28,38,2,8.0,Medium,0,7
+USA,Folarin Balogun,Forward,23,Monaco,Ligue 1,16,8,30,18,8,8.5,Low,0,7
+USA,Matt Turner,Goalkeeper,30,Crystal Palace,Premier League,0,0,28,42,0,7.8,Low,0,6
+Colombia,Luis Diaz,Forward,28,Liverpool,Premier League,18,10,34,52,18,9.0,Low,0,9
+Colombia,James Rodriguez,Midfielder,33,Rayo Vallecano,La Liga,8,12,28,82,28,7.8,Medium,1,7
+Colombia,Jhon Duran,Forward,21,Aston Villa,Premier League,16,6,30,12,6,8.5,Low,0,7
+Colombia,Richard Rios,Midfielder,24,Palmeiras,Brasileirao,6,8,32,18,4,8.2,Low,0,7
+South Korea,Son Heung-min,Forward,32,Tottenham,Premier League,18,12,32,122,48,8.8,Low,1,9
+South Korea,Lee Kang-in,Midfielder,23,PSG,Ligue 1,10,12,30,42,12,8.8,Low,0,8
+South Korea,Kim Min-jae,Defender,28,Bayern Munich,Bundesliga,3,2,30,52,4,9.0,Low,0,9

@@ -1,0 +1,17 @@
+team1,team2,matches_played,team1_wins,draws,team2_wins,team1_goals,team2_goals,last_meeting_result
+Brazil,Argentina,108,36,26,46,170,165,Draw
+Brazil,France,12,3,4,5,14,16,France Win
+Brazil,Germany,23,12,4,7,42,28,Brazil Win
+Brazil,England,14,4,4,6,18,20,England Win
+France,Argentina,12,4,3,5,14,16,Argentina Win
+France,England,32,17,9,6,52,38,France Win
+France,Spain,14,5,4,5,18,18,Draw
+Germany,England,22,12,5,5,48,30,Germany Win
+Spain,England,26,12,8,6,42,32,Spain Win
+Argentina,England,16,6,4,6,22,22,Argentina Win
+Morocco,France,8,2,2,4,10,14,France Win
+Japan,Germany,4,2,0,2,5,5,Draw
+USA,England,4,1,1,2,3,6,England Win
+Portugal,France,18,5,4,9,20,28,France Win
+Colombia,Argentina,38,12,10,16,48,62,Argentina Win
+South Korea,Germany,4,1,1,2,4,6,Germany Win

@@ -54,7 +54,7 @@ df = teams.merge(player_stats, on='team', how='left')
 numeric_cols = ['avg_form_rating', 'avg_world_class',
                 'total_goals', 'total_assists']
 for col in numeric_cols:
-    df[col].fillna(df[col].median(), inplace=True)
+    df[col] = df[col].fillna(df[col].median())
 
 # 8 — FIFA ranking score (invert so lower rank = higher score)
 df['ranking_score'] = (df['fifa_ranking'].max() -
